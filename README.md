@@ -2,6 +2,8 @@
 
 A Jellyfin plugin that automatically hides `.disc` stub placeholders once a real video file is available for that title, and restores them again if the video is removed.
 
+> **Companion plugin**: [JellyStrmTurbo](https://github.com/planet22/JellyStrmTurbo) marks remote `.strm` sources as Direct Play so clients open the URL themselves instead of streaming through the Jellyfin server.
+
 ## The problem
 
 Jellyfin uses `.disc` stub files to represent physical DVD/Blu-ray entries in your library when you don't have a digital copy on hand. If you later add the actual video (a ripped file, a remux, or a `.strm` pointing at one), Jellyfin can end up showing both the disc placeholder and the playable video side by side. Disc Stub Hider removes that duplication automatically.
